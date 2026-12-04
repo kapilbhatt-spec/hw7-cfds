@@ -1,5 +1,7 @@
 # hw7-cfds: Diabetes prediction API
 
+Group members - Gshan, Kapil and Roy
+
 A FastAPI service that serves a Random Forest model (trained in hw4) to predict
 `diabetes_mellitus` from 10 patient features.
 
